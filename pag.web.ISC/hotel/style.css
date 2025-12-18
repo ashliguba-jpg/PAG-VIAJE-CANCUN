@@ -1,0 +1,95 @@
+/* Reseteo básico para evitar estilos por defecto */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Fondo general con textura suave de playa */
+body {
+    background-color: #f5f9fc; /* Azul cielo pálido */
+    background-image: linear-gradient(rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.5)), 
+                      url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1353&q=80');
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* Título con color de mar profundo y sombra suave */
+h1 {
+    color: #0a3d62; /* Azul mar oscuro */
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 1.8rem; /* Ajustado para móviles */
+    text-shadow: 1px 1px 3px rgba(255, 255, 255, 0.7);
+}
+
+/* Etiqueta con color de arena cálida */
+label {
+    color: #f9ca24; /* Amarillo arena brillante */
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+    text-shadow: 0.5px 0.5px 1px rgba(0, 0, 0, 0.3);
+}
+
+/* Lista desplegable con estilo moderno y colores de playa */
+#opciones-lista {
+    width: 100%;
+    max-width: 400px;
+    padding: 12px 15px;
+    border: 2px solid #3c6382; /* Azul mar medio */
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 0.9);
+    color: #0a3d62; /* Azul mar oscuro para texto */
+    font-size: 1rem;
+    cursor: pointer;
+    appearance: none; /* Quita estilo por defecto del navegador */
+    -webkit-appearance: none;
+    /* Ícono personalizado de flecha (simula ola) */
+    background-image: url('data:image/svg+xml;charset=US-ASCII,<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="%233c6382" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>');
+    background-repeat: no-repeat;
+    background-position: right 15px center;
+}
+
+/* Efecto hover y focus para interactividad */
+#opciones-lista:hover {
+    border-color: #f9ca24;
+    background-color: white;
+}
+
+#opciones-lista:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(60, 99, 130, 0.2);
+}
+
+/* Ajustes para pantallas muy pequeñas */
+@media (max-width: 360px) {
+    h1 {
+        font-size: 1.5rem;
+    }
+    
+    label {
+        font-size: 1rem;
+    }
+}
+
+button {
+    background-color:#0a3d62;
+    color: rgb(222, 210, 242);
+    padding: 10px 20px;
+    border:  none;
+    border-radius:  5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top:  15px;
+ }
+ button:hover {
+    background-color: #f9ca24;
+ }

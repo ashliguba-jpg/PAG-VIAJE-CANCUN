@@ -1,0 +1,117 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Fondo general con textura suave de playa */
+body {
+    background-color: #f5f9fc; /* Azul cielo pálido */
+    background-image: linear-gradient(rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.5)), 
+                      url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1353&q=80');
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+
+h2 {
+    text-align: center;
+    color: #00698f;
+    margin-bottom: 20px;
+    font-size:xx-large;
+}
+h3 {
+    text-align:center;
+    color: lab(50.62% 76.09 61.89);
+    margin-bottom: 20px;
+    font-size: small;
+}
+
+form {
+    width: 600px;
+    margin: 0 auto;
+    padding: 80px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.campo {
+    position: relative;
+    margin-bottom: 20px;
+}
+input[type="text"], input[type="tel"] {
+    width: 100%;
+    height: 60px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+input[type="text"]:focus, input[type="tel"]:focus {
+    border-color: #00698f;
+    box-shadow: 0 0 5px rgba(0, 105, 143, 0.5);
+}
+
+label {
+    position: absolute;
+    top: -10px;
+    left: 10px;
+    
+    padding: 0 5px;
+    font-size: 12px;
+    color: #666;
+    display: none;
+}
+
+input:invalid + label {
+    display: block;
+    color: #f00;
+}
+
+.boton {
+    width: 100%;
+    height: 40px;
+    background-color: #00698f;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.boton:hover {
+    background-color: #005c7a;
+}
+
+main{
+    width: 400px;
+    
+    
+    border-radius: 1px solid #ddd;
+    
+    border-radius: 10px;
+}
+button{
+    width: 100%;
+    height: 40px;
+    background-color: #00698f;
+    color:#fff;
+    border: none;
+    border-radius: 5px;
+    border: 5px solid #ddd;
+}
+h7 {
+    text-align: center;
+    color: #00698f;
+    font-size:xx-large;
+    padding: 60px;
+    border-radius: 15px;
+}
